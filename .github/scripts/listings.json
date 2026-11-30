@@ -1,151 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "Crusoe",
-        "id": "7a89ba2d-d26f-4bea-a13f-380d6933b7b5",
-        "title": "Product Manager Intern",
-        "active": false,
-        "terms": [
-            "Winter 2026",
-            "Spring 2027",
-            "Summer 2027"
-        ],
-        "date_updated": 1775266741,
-        "date_posted": 1775264930,
-        "url": "https://jobs.ashbyhq.com/Crusoe/a2795433-0c9a-4035-bd32-d0272a936aae/application",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Crusoe",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Goosehead Insurance",
-        "id": "269e761c-536a-4662-96bc-25fed7fdfab9",
-        "title": "Data Science Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775266741,
-        "date_posted": 1775264883,
-        "url": "https://goosehead.wd503.myworkdayjobs.com/Careers/job/Westlake/Data-Science-Intern_JR103804",
-        "locations": [
-            "Lakewood, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/Goosehead-Insurance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Bloom Energy",
-        "id": "439ec2b3-ea5e-43c9-9de6-e07a7504b184",
-        "title": "Failure Analysis Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775266741,
-        "date_posted": 1775264871,
-        "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Failure-Analysis-Engineering-Intern_JR-21213",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Bloom-Energy",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Securitas",
-        "id": "fb68609e-4629-46a5-bb48-28b682c697a7",
-        "title": "Intern AI & Automation",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775284165,
-        "date_posted": 1775282690,
-        "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/169188",
-        "locations": [
-            "Parsippany-Troy Hills, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Securitas",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Vertex Pharmaceuticals",
-        "id": "26619ab2-a3c0-4877-8bb8-f17dcdf6e529",
-        "title": "Vertex Co-op - Instrumentation Engineer",
-        "active": false,
-        "terms": [
-            "Summer 2026",
-            "Fall 2026",
-            "Winter 2026"
-        ],
-        "date_updated": 1775284381,
-        "date_posted": 1775282785,
-        "url": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Vertex-Fall-Co-op-2026--Instrumentation-Engineer_REQ-28216-1",
-        "locations": [
-            "San Diego, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Vertex-Pharmaceuticals",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Securitas",
-        "id": "962af3e4-5872-4870-bab4-71fdbb3b61d1",
-        "title": "Intern Data & Insights Analysis",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775284234,
-        "date_posted": 1775282689,
-        "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/169186",
-        "locations": [
-            "Westlake Village, CA",
-            "Charlotte, NC",
-            "Parsippany-Troy Hills, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Securitas",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Rogers Behavioral Health",
         "id": "6ee7b98c-ff40-48fa-9739-71119f369879",
@@ -165,29 +20,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Magna",
-        "id": "118e6b90-16a8-45d0-9591-bb56963d862d",
-        "title": "Manufacturing Execution Systems \u2013 Intern/Co-op - Manufacturing Execution Systems",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775297046,
-        "date_posted": 1775295067,
-        "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Milton-Ontario-CA/Manufacturing-Execution-Systems--MES--Co-Op---Starting-in-May_R00234315",
-        "locations": [
-            "Oakville, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Magna",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -233,29 +65,6 @@
             "London, UK"
         ],
         "company_url": "https://simplify.jobs/c/Hitachi",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Bank of Montreal",
-        "id": "e8669deb-1438-44f0-8a10-7b9de7fb4987",
-        "title": "Intern System Support",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775296802,
-        "date_posted": 1775294005,
-        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Intern-System-Support_R260010147",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/BMO",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -354,29 +163,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Draper",
-        "id": "76e28dd9-7696-47d4-a2bc-f95190292e54",
-        "title": "Electro-Mechanical Instrument Co-op",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775295721,
-        "date_posted": 1775294143,
-        "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Co-op_JR002200",
-        "locations": [
-            "Cambridge, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Draper",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Johnson & Johnson",
         "id": "832ddf0c-e94f-40c0-9e5f-6192ce15e6ed",
         "title": "Surgery Design & Development Co-op",
@@ -397,30 +183,6 @@
             "Bachelor's",
             "Master's",
             "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "KLA",
-        "id": "6b334889-b208-4090-bd77-92be572d30d4",
-        "title": "Environmental Health and Safety Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775298020,
-        "date_posted": 1775294568,
-        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Environmental-Health-and-Safety-Internship_2635201",
-        "locations": [
-            "Ann Arbor, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -495,30 +257,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Resmed",
-        "id": "83190747-5351-452e-8749-354606aaa085",
-        "title": "Automation Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775297923,
-        "date_posted": 1775295035,
-        "url": "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/Atlanta-GA-United-States/Automation-Intern_JR_047985",
-        "locations": [
-            "Norcross, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Resmed",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Motorola",
         "id": "905c17f5-b0a8-40ec-bcd1-c70ae19f5560",
         "title": "Software Engineering Intern",
@@ -557,29 +295,6 @@
             "Houston, TX"
         ],
         "company_url": "https://simplify.jobs/c/LivaNova",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "KLA",
-        "id": "fa0a37e6-9b57-4e97-969a-645c75207b01",
-        "title": "System Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775294821,
-        "date_posted": 1775294571,
-        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2532514",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -3433,30 +3148,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Strategic Education",
-        "id": "1e5f8c0d-d2fe-4a7e-ada4-34182af11713",
-        "title": "AI Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775557801,
-        "date_posted": 1775294943,
-        "url": "https://strayer.wd1.myworkdayjobs.com/en-US/SEI/job/Minneapolis-MN/UI-Product-Development-Intern_R29539",
-        "locations": [
-            "Minneapolis, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/c37aef6c-b4ea-4d9f-a94f-9ecdc9ce90f6",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
     },
     {
         "source": "Simplify",
@@ -138535,7 +138226,7 @@
         "company_name": "KeyBank",
         "id": "093ca891-a330-4763-aeb5-b6195cb0df79",
         "title": "Analytics and Quantitative Modeling Intern - Analytics & Quantitative Modeling",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -143041,7 +142732,7 @@
         "company_name": "Thomson Reuters",
         "id": "ac5989fe-f0e5-4cd6-a149-b8329eda175c",
         "title": "Applied Research Intern - NLP/ML/GenAI",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -161001,7 +160692,7 @@
         "company_name": "Johnson & Johnson",
         "id": "8b9160e4-1462-4f6c-a1bd-b3b35e9f61d2",
         "title": "Software Engineer Co-op - MedTech",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -161218,7 +160909,7 @@
         "company_name": "Capital One",
         "id": "49811d2d-c4c5-4b12-a63a-f0be4842a2d5",
         "title": "Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -163668,7 +163359,7 @@
         "company_name": "CSX",
         "id": "7446a6fa-1e34-44e8-8b3a-46688131ec9f",
         "title": "Intermodal Intern - Summer 2027 - Paid",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -174738,7 +174429,7 @@
         "company_name": "Booz Allen",
         "id": "1cd3e703-e004-4850-8dc5-440acec35de0",
         "title": "Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -179234,7 +178925,7 @@
         "company_name": "Vermeer",
         "id": "bb2f8b27-d8ac-4010-844d-cd271e47879e",
         "title": "Software Engineer Intern - IT",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -179306,7 +178997,7 @@
         "company_name": "Rockwell Automation",
         "id": "6dd8231b-af5b-412e-bbe4-d94af163d8f7",
         "title": "Content Software Development Intern - Lifecycle Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -179469,7 +179160,7 @@
         "company_name": "Rockwell Automation",
         "id": "8d011c08-4f57-4497-bb0b-0237ce363f1f",
         "title": "Content Software Development Intern - Lifecycle Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -185200,7 +184891,7 @@
         "company_name": "Northrop Grumman",
         "id": "68f77e24-7325-4a04-9e6f-048e16a551a1",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -197111,7 +196802,7 @@
         "company_name": "GE Vernova",
         "id": "124b21b2-cf3e-4f05-b00b-9a085a704bbe",
         "title": "Hardware Engineer Intern - Critical Infrastructure Communications",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -197850,7 +197541,7 @@
         "company_name": "GE Vernova",
         "id": "6a8f1faa-5850-48ba-a7e1-9d5ab8c3fe4f",
         "title": "Hardware Engineer Intern - Critical Infrastructure Communications",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -215170,7 +214861,7 @@
         "company_name": "Grass Valley",
         "id": "21f9c4dc-c7c2-4e98-bff4-c5632ecddd7f",
         "title": "Software Development Intern - Core Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -256454,7 +256145,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -262802,7 +262493,7 @@
         "company_name": "Notion",
         "id": "4ebbeec3-7c6e-4921-bd4a-0131e3cc0c04",
         "title": "Mobile Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -290111,7 +289802,7 @@
         "company_name": "ABB",
         "id": "f8e5913f-abf8-4eed-838d-d784c5b7907b",
         "title": "AI Engineering ERP Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -290503,7 +290194,7 @@
         "company_name": "ABB",
         "id": "fc5e6607-4ac0-4e9c-9d0d-429cb1076eee",
         "title": "AI Engineering Intern - Business Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -290860,7 +290551,7 @@
         "company_name": "RTX",
         "id": "9f1c1a85-4cae-4368-9581-1d11c5fa2ed0",
         "title": "FPGA Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -296361,7 +296052,7 @@
         "company_name": "Modernizing Medicine",
         "id": "fd295519-9a15-422a-a9c7-36067c9a404a",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -302440,7 +302131,7 @@
         "company_name": "Manulife Financial",
         "id": "544ce77e-7c9e-4a5b-906c-328f44f3e43c",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -302562,7 +302253,7 @@
         "company_name": "Manulife Financial",
         "id": "39dba016-ac2a-4b66-bdf1-5b7797e3756c",
         "title": "Software Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -307386,7 +307077,7 @@
         "company_name": "Certara",
         "id": "36db5d55-cdde-43f9-8c81-220ccaceb029",
         "title": "Junior Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -309356,7 +309047,7 @@
         "company_name": "Manulife Financial",
         "id": "f07c4188-7f6d-47ee-b9ab-5a380934c27d",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -309839,7 +309530,7 @@
         "company_name": "Manulife Financial",
         "id": "05a491cc-5552-4539-b1dc-4bba5dbdcc6c",
         "title": "Software Engineer Intern - Software Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -319834,7 +319525,7 @@
         "company_name": "Graphcore",
         "id": "2daa0935-6cda-4a8e-abbb-535d071cc192",
         "title": "Firmware Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -319859,7 +319550,7 @@
         "company_name": "Graphcore",
         "id": "1485ec07-2c14-4ae8-a084-e66e813ed92a",
         "title": "Hardware Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -329770,7 +329461,7 @@
         "company_name": "CSX",
         "id": "937873c5-2449-4915-8de1-10fd40d285df",
         "title": "Mechanical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -334381,7 +334072,7 @@
         "company_name": "Nike",
         "id": "68798195-c0ff-48d5-9008-b0518e01e992",
         "title": "Merchandising Graduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -344199,7 +343890,7 @@
         "company_name": "RTX",
         "id": "0c109763-7f92-446e-847b-f3410ae8c02a",
         "title": "Hardware Electrical Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -379554,7 +379245,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "00953f3c-6f6f-4019-b9c6-068ae4854c7e",
         "title": "Systems Engineering Intern - Sonar",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -380782,7 +380473,7 @@
         "company_name": "Exelon",
         "id": "88f39a62-41a2-461e-af8d-da1fdce26b4e",
         "title": "Forestry/Vegetation Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -387223,7 +386914,7 @@
         "company_name": "NextEra Energy",
         "id": "d02a74dd-8183-4a37-8203-b66654240269",
         "title": "Software Engineering Intern - Technical",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -390283,7 +389974,7 @@
         "company_name": "IQT",
         "id": "2e2c2c90-9468-4d9b-9ef0-1f63fc6e8032",
         "title": "Engineering Intern - Rapid Prototyping Group",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2026"
         ],
@@ -408579,7 +408270,7 @@
         "company_name": "Amentum",
         "id": "8c8d24f5-8690-4c77-8e7a-3a800b5eb6f3",
         "title": "Immersive Imagery Software/Hardware Lab Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -411708,7 +411399,7 @@
         "company_name": "RTX",
         "id": "d1e8d770-6042-4a01-8c67-67b6e583e8c1",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413630,6 +413321,172 @@
             "Menlo Park, CA"
         ],
         "company_url": "https://simplify.jobs/c/Meta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Micron Technology",
+        "id": "8d74a4e0-6d9b-40bf-b64e-16d6d5ecc516",
+        "title": "Product Development AI Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796005109,
+        "date_posted": 1795910400,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
+        "locations": [
+            "Boise, ID"
+        ],
+        "company_url": "https://simplify.jobs/c/Micron-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Trimble",
+        "id": "182b6b08-02f6-4e5d-9d04-66cff81a01f5",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796023133,
+        "date_posted": 1795910400,
+        "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214",
+        "locations": [
+            "Lake Oswego, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Trimble",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Travelers",
+        "id": "37d341cc-fdae-4247-9560-7bcd7e6f2e54",
+        "title": "Data Science Leadership Development Program Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796022426,
+        "date_posted": 1795996800,
+        "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
+        "locations": [
+            "Hartford, CT",
+            "St Paul, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Travelers",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nucor",
+        "id": "432e60f0-f4e4-4063-bb04-172b596b03a8",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796025428,
+        "date_posted": 1796025313,
+        "url": "https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors",
+        "locations": [
+            "Rock Hill, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Nucor",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Dymon Asia Capital",
+        "id": "e9b7ba96-1fa9-4822-a207-495549d58286",
+        "title": "Quantitative Research Intern - Systematic Futures",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796024726,
+        "date_posted": 1796009332,
+        "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
+        "locations": [
+            "London, UK",
+            "Singapore"
+        ],
+        "company_url": "https://simplify.jobs/c/Dymon-Asia-Capital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Dymon Asia Capital",
+        "id": "e84c9944-c428-4580-a943-cb580209929f",
+        "title": "Quantitative Engineering & Data Internship - Systematic Futures",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796024705,
+        "date_posted": 1796009578,
+        "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201",
+        "locations": [
+            "London, UK",
+            "Singapore"
+        ],
+        "company_url": "https://simplify.jobs/c/Dymon-Asia-Capital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Live Nation Entertainment",
+        "id": "01fb0906-c350-482e-85ac-e0dc2c16dab9",
+        "title": "Strategy and Analytics Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796025788,
+        "date_posted": 1795996800,
+        "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525",
+        "locations": [
+            "Beverly Hills, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Live-Nation-Entertainment",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
