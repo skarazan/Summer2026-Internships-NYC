@@ -1,74 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Tandem Diabetes Care",
-        "id": "3d3c84a4-42aa-4981-ba2e-f8cb88cdd251",
-        "title": "Agentic AI Analytics Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775697670,
-        "date_posted": 1775696758,
-        "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---Barnes/Agentic-AI-Analytics-Intern_JR100980-1",
-        "locations": [
-            "Del Mar, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tandem-Diabetes-Care",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Trane Technologies",
-        "id": "4e27b302-b661-4e1d-ac6d-1b4931f4114d",
-        "title": "Analytics & Data Science Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775716824,
-        "date_posted": 1775714921,
-        "url": "https://careers.tranetechnologies.com/global/en/job/92502564",
-        "locations": [
-            "Minneapolis, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/Trane-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Hewlett Packard Enterprise",
-        "id": "76a26c72-015e-4cc9-8c41-67ead0955ae4",
-        "title": "Product Marketing Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775716393,
-        "date_posted": 1775714921,
-        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Product-Marketing-Intern_1202315-1",
-        "locations": [
-            "Spring, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Cloudflare",
         "id": "05e0144d-4638-4675-a404-a01fc305640b",
@@ -6660,28 +6592,6 @@
         "date_posted": 1776158013,
         "company_url": "",
         "is_visible": true
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Superbet",
-        "id": "6f605e37-42f0-46bc-86a0-75836f976cc3",
-        "title": "Super Erasmus Traineeship",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1776162317,
-        "date_posted": 1775696901,
-        "url": "https://job-boards.eu.greenhouse.io/superbet/jobs/4807395101",
-        "locations": [
-            "London, UK",
-            "Madrid, Spain"
-        ],
-        "company_url": "https://simplify.jobs/c/Superbet",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -86051,7 +85961,7 @@
         "company_name": "Citadel",
         "id": "1f74ca3f-e832-45e6-bc13-b8222034e373",
         "title": "Quantitative Research Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -89683,7 +89593,7 @@
         "company_name": "Citadel",
         "id": "48327e8c-a8f7-4339-83a4-019ef774f663",
         "title": "Quantitative Research Analyst Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -89709,7 +89619,7 @@
         "company_name": "Citadel Securities",
         "id": "c76dbe61-c0f6-47a8-b05e-b219b4e28fb7",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -89756,7 +89666,7 @@
         "company_name": "Citadel",
         "id": "28286b52-4c99-4d00-a870-d919c13d68c6",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -95729,7 +95639,7 @@
         "company_name": "Citadel",
         "id": "bd8719b9-2be8-458c-ad81-df18b03a5ef2",
         "title": "Quantitative Research Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -125702,7 +125612,7 @@
         "company_name": "Citadel",
         "id": "de926b0a-99e7-4dbd-94cd-334ec565be9f",
         "title": "Sector Data Scientist Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -195097,7 +195007,7 @@
         "company_name": "CNA Insurance",
         "id": "282fc534-4cf8-4c34-b2b9-92e29bff62ce",
         "title": "Technology Internship - Software Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -201805,7 +201715,7 @@
         "company_name": "Ingredion",
         "id": "30dd5981-4dd4-4270-a114-1f8d10583205",
         "title": "Supply Chain Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -212014,7 +211924,7 @@
         "company_name": "National Information Solutions Cooperative",
         "id": "a9bfa56a-2b9d-4f54-922b-5a88a03a6af6",
         "title": "Database Conversion Programming Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -214355,7 +214265,7 @@
         "company_name": "Walmart",
         "id": "f00e8399-0777-4e56-b2cb-0fd0631a0655",
         "title": "Software Engineer 2 Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -218112,7 +218022,7 @@
         "company_name": "LabCorp",
         "id": "da9bd09e-497e-4156-97b9-4e15e2f7f027",
         "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -229469,7 +229379,7 @@
         "company_name": "Citadel Securities",
         "id": "25dd4ce6-5b41-41fb-9f9c-dabce0749a16",
         "title": "Quantitative Researcher Intern - US",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -230859,7 +230769,7 @@
         "company_name": "Citadel",
         "id": "097e4adf-07db-4666-8e68-29b3364bc0eb",
         "title": "Quantitative Researcher Post-Doctoral Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -238640,7 +238550,7 @@
         "company_name": "TRC Companies",
         "id": "9e8ec50b-4857-4cc5-b158-8915ba1d6071",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -243075,7 +242985,7 @@
         "company_name": "Cadence Design Systems",
         "id": "4e7f83af-b1d7-4d3f-87d2-6c7b9c561e5c",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -243216,7 +243126,7 @@
         "company_name": "Cadence Design Systems",
         "id": "63cf14be-15d6-45cd-a870-179516ae1a29",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -247071,7 +246981,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -256660,7 +256570,7 @@
         "company_name": "Greenheck Group",
         "id": "f8aa999f-66d3-4ae6-b0bf-286944064197",
         "title": "Application Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -285065,7 +284975,7 @@
         "company_name": "Waymo",
         "id": "c8f21f2d-6090-47e0-9b3c-d232b71af4e6",
         "title": "Perception Intern - Robotics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -294783,7 +294693,7 @@
         "company_name": "Manulife Financial",
         "id": "544ce77e-7c9e-4a5b-906c-328f44f3e43c",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -297850,7 +297760,7 @@
         "company_name": "Meta",
         "id": "011d85a2-4a19-4a98-8741-666607401044",
         "title": "Research Scientist Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -337341,7 +337251,7 @@
         "company_name": "Applied Materials",
         "id": "429206eb-1f40-45d7-b889-7f15adca52b5",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -349816,7 +349726,7 @@
         "company_name": "LexisNexis Risk Solutions",
         "id": "5e330896-c4d5-49b9-815e-79ff21bc19c7",
         "title": "Product Management Intern - Insurance",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -362956,7 +362866,7 @@
         "company_name": "Trimble",
         "id": "92c56318-c58d-4fae-9c50-ea45969d0067",
         "title": "AI Automation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -363148,7 +363058,7 @@
         "company_name": "Docusign",
         "id": "0d908546-5e6a-4bc3-9b63-4306b910d816",
         "title": "Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -365496,7 +365406,7 @@
         "company_name": "Kensington",
         "id": "3646873a-8686-46f7-9475-cebfe98ac4ff",
         "title": "BI/Data Analyst Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -386408,7 +386318,7 @@
         "company_name": "Waymo",
         "id": "62a276ae-a9d7-4971-91d6-af6673585530",
         "title": "Agentic AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -393409,7 +393319,7 @@
         "company_name": "Neogen",
         "id": "9c9115ad-7e10-4ed2-9f6d-b00d4a2c8f1c",
         "title": "Embedded Systems Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -393661,7 +393571,7 @@
         "company_name": "QSL",
         "id": "d9d37c94-a957-47d8-acce-351a80f126dc",
         "title": "Software Development and Artificial Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -418689,6 +418599,441 @@
             "East Syracuse, NY"
         ],
         "company_url": "https://simplify.jobs/c/Saab",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "T-Mobile",
+        "id": "b3ab30a1-a798-4bfe-a142-e67222dc89b9",
+        "title": "Software Engineering AI & Data Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796429038,
+        "date_posted": 1796342400,
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/T-Mobile",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "T-Mobile",
+        "id": "68e52937-1caf-43ac-914a-cb537094b82a",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796429039,
+        "date_posted": 1796342400,
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/T-Mobile",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Skanska",
+        "id": "77b437d8-3651-45a8-87be-06c97a7cf843",
+        "title": "Data Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796428982,
+        "date_posted": 1796342400,
+        "url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Charlotte, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Skanska",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Pacific Northwest National Laboratory",
+        "id": "08ce2f7b-0219-436d-a44b-ac5d5df33ca4",
+        "title": "Master's Intern - Chemical & Bio Processing",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796429041,
+        "date_posted": 1796414700,
+        "url": "https://careers.pnnl.gov/jobs/15398?icims=1&lang=en-us",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Pacific-Northwest-National-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Xometry",
+        "id": "86fdf543-5691-4cd8-b5fb-b0a1703cb0d9",
+        "title": "Marketing Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796428814,
+        "date_posted": 1796416065,
+        "url": "https://job-boards.greenhouse.io/xometry/jobs/5317432007",
+        "locations": [
+            "Lexington, KY",
+            "North Bethesda, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Xometry",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Honeywell",
+        "id": "9dbecbb2-1953-4baa-aef4-40cde7031286",
+        "title": "Data Science Engineer PhD Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796428847,
+        "date_posted": 1796428629,
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Honeywell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TerraPower",
+        "id": "66afd4ab-a475-440c-aac5-f0942d381b46",
+        "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796428814,
+        "date_posted": 1796419292,
+        "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TerraPower",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Honeywell",
+        "id": "4eaf54ce-974c-4b66-bd79-a8cec622049c",
+        "title": "Data Engineer Intern - Data Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796428848,
+        "date_posted": 1796428628,
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Honeywell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TerraPower",
+        "id": "b3ddfe2a-6c3c-4af3-a41f-84b7188f6f29",
+        "title": "AI Developer Intern - Finance",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796428814,
+        "date_posted": 1796420948,
+        "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TerraPower",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Honeywell",
+        "id": "57fb29f0-9d9b-4f8b-9b8c-fd720f83679a",
+        "title": "Full Stack Data Engineer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796428849,
+        "date_posted": 1796428629,
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Honeywell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TerraPower",
+        "id": "06de1bf6-78c0-46b5-9402-d1729c994fa2",
+        "title": "Digital Twin Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796428814,
+        "date_posted": 1796421579,
+        "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TerraPower",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Snap",
+        "id": "13deec22-62db-4b11-acc6-91cc61cf63fc",
+        "title": "Research Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796437622,
+        "date_posted": 1796342400,
+        "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Snap",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Starfish Space",
+        "id": "f19abac7-34db-421e-bbfb-6b4bf288fca8",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796436758,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true",
+        "locations": [
+            "Tukwila, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Starfish-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tencent",
+        "id": "a74c7ee2-e18b-4cae-8c98-32b386320bdc",
+        "title": "Large Model Algorithm Researcher Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796436726,
+        "date_posted": 1796342400,
+        "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tencent",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tencent",
+        "id": "16652e28-880b-454c-a2b8-3fc921a03777",
+        "title": "Large Model Algorithm Researcher Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796436726,
+        "date_posted": 1796342400,
+        "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tencent",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TerraPower",
+        "id": "c877731f-88a4-44d1-85b7-eab9d5e72212",
+        "title": "Operations Technical Data Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796436361,
+        "date_posted": 1796435851,
+        "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
+        "locations": [
+            "Everett, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TerraPower",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Applied Materials",
+        "id": "1ef13ad3-5d4b-4911-8d51-49546d1b1efa",
+        "title": "Product Line Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796436378,
+        "date_posted": 1796342400,
+        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Applied-Materials",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NVIDIA",
+        "id": "47254cbe-8e4e-4823-9498-2c31032a6739",
+        "title": "Agentic AI Engineer Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796439423,
+        "date_posted": 1796342400,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+        "locations": [
+            "Canada",
+            "Santa Clara, CA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Preference Model",
+        "id": "bc6d749e-26aa-45ee-8c96-5b92e6a1846b",
+        "title": "Research Fellow - Alignment & Safety",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1796454554,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Preference-Model",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
