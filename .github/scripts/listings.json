@@ -1,29 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Parsons",
-        "id": "b0765f9a-486a-4128-979c-3cd1149f3f3d",
-        "title": "Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775985850,
-        "date_posted": 1775984616,
-        "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CA-Camarillo/Software-Engineer-Intern_R179340-1",
-        "locations": [
-            "Camarillo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Parsons",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "RTX",
         "id": "e0e4bbf9-704d-4b91-a44f-4b0a8ca4be36",
@@ -113883,7 +113860,7 @@
         "company_name": "Microsoft",
         "id": "25286ad8-8260-4a0d-9ab1-89a677c29b20",
         "title": "Software Engineer: AI/ML & LLM Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -114000,7 +113977,7 @@
         "company_name": "Microsoft",
         "id": "ed31bd8d-9acf-436c-9628-1d4c79959bac",
         "title": "Full-Stack Product Engineer Intern - Web + Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -114024,7 +114001,7 @@
         "company_name": "Microsoft",
         "id": "7e143f06-1c28-41b7-9291-53a869d86325",
         "title": "Software Engineer Intern - Cloud & Distributed Backend",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -134879,7 +134856,7 @@
         "company_name": "Flagright",
         "id": "b5555ab8-6ef3-4ef5-9be9-74a2dfd8311f",
         "title": "Product Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -186964,7 +186941,7 @@
         "company_name": "Pennsylvania State University",
         "id": "93e325b1-07c2-48a6-97eb-affa3dd10b6a",
         "title": "AI/ML Research Support Intern - Visualization and Decision Support Division",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Spring 2027"
@@ -211098,7 +211075,7 @@
         "company_name": "Vishay Intertechnology",
         "id": "62fa11fb-2b9b-447b-85b5-8549eec6428f",
         "title": "R&D Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -247409,7 +247386,7 @@
         "company_name": "Figma",
         "id": "cb130a57-72be-4745-8c77-a3538eea00b7",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -290419,7 +290396,7 @@
         "company_name": "Electronic Arts",
         "id": "9c64ea05-ef86-4f4e-a20c-74a25b071a10",
         "title": "Data and AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -316301,7 +316278,7 @@
         "company_name": "TikTok",
         "id": "9e4636b4-4768-4f2d-9f37-957a86be35e0",
         "title": "Seller Content Project Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -316324,7 +316301,7 @@
         "company_name": "TikTok",
         "id": "281c0af5-17e1-496d-ad14-165ab03654b9",
         "title": "Seller Content Project Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -321147,7 +321124,7 @@
         "company_name": "Auto-Owners Insurance",
         "id": "69f01b48-7d56-4df4-946d-c163ffc2eacc",
         "title": "Business Intelligence Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -330203,7 +330180,7 @@
         "company_name": "ACLU Kentucky",
         "id": "cadc94e7-9726-4c36-8cce-d06bf21a5a85",
         "title": "Undergraduate Software Engineer Intern - Technology and Analytics Department-Educate Pod",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -336539,7 +336516,7 @@
         "company_name": "TobogganLabs",
         "id": "d3fea6f1-3557-4f70-b650-ab6dedaf6706",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -355618,7 +355595,7 @@
         "company_name": "Little Caesars Enterprises",
         "id": "fe236070-be61-4ddf-b369-1eab4543e031",
         "title": "Data IT Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -359282,7 +359259,7 @@
         "company_name": "Pennsylvania State University",
         "id": "c194dfb1-1842-4eec-b5ea-bf4d1cbd6786",
         "title": "Autonomous Processing Research & Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -362511,7 +362488,7 @@
         "company_name": "Fortrea",
         "id": "de7fe0e3-6022-4f95-a291-1b8cc48f3f10",
         "title": "AIML Rapid Development Studio Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -367544,7 +367521,7 @@
         "company_name": "TikTok",
         "id": "895887b9-4d2a-4f50-bc34-3b9a8b82d541",
         "title": "Platform Campaign Project Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -374967,7 +374944,7 @@
         "company_name": "Samsung",
         "id": "ec82affa-7a1c-4750-af20-7ed5c5aabcd6",
         "title": "AI Systems Performance Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -380645,7 +380622,7 @@
         "company_name": "Canadian Strategic Missions",
         "id": "0398ec3d-cdf1-4c12-9aab-b7ff257065b7",
         "title": "Engineering Intern - Labs",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -380923,7 +380900,7 @@
         "company_name": "DriveWealth",
         "id": "3f1088e9-3742-4919-8f86-1fb30cc82265",
         "title": "AI Consulting Associate Program People Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -388817,7 +388794,7 @@
         "company_name": "RTX",
         "id": "e7c2e379-3430-42d1-abd6-d69a7fab5857",
         "title": "Advanced Effector Guidance Systems Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -397440,7 +397417,7 @@
         "company_name": "Alexion",
         "id": "9e91688a-6bad-488e-8e45-b49824eba783",
         "title": "Business Partner Intern - Business Partner",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -402807,7 +402784,7 @@
         "company_name": "OLG",
         "id": "ae3abc4b-720e-453b-8c2e-ed6803d43679",
         "title": "Information Governance Specialist Student Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -410991,7 +410968,7 @@
         "company_name": "Zebra Technologies",
         "id": "e9e2ec9c-5503-428a-8e79-a1f6cbd3fedd",
         "title": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414576,7 +414553,7 @@
         "company_name": "Ambiq",
         "id": "780a421e-85a2-42ff-b5dd-2ce7fea25aea",
         "title": "Verification Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414666,7 +414643,7 @@
         "company_name": "Skanska",
         "id": "77b437d8-3651-45a8-87be-06c97a7cf843",
         "title": "Data Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416509,7 +416486,7 @@
         "company_name": "Skyworks",
         "id": "44b874ba-b5fb-4334-8a6f-5189e00cbb42",
         "title": "RFIC Design Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -416607,7 +416584,7 @@
         "company_name": "Skyworks",
         "id": "33d02041-0db7-424c-9628-6f1146eea25e",
         "title": "Electronic Design Automation Co-op - Jan-June",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -417014,7 +416991,7 @@
         "company_name": "UL Solutions",
         "id": "515e0980-0535-4886-a73e-a730fd30e575",
         "title": "SAR Laboratory Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -419497,6 +419474,175 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Samsung",
+        "id": "d2cf16d4-8893-4e05-b6d4-ae77f87d1900",
+        "title": "Generative AI Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796716475,
+        "date_posted": 1796708149,
+        "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Samsung",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Odyssey",
+        "id": "2aa02756-c774-42ae-8b68-dc689ad21b91",
+        "title": "Research Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796722042,
+        "date_posted": 1783174091,
+        "url": "https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be/application?embed=true",
+        "locations": [
+            "Palo Alto, CA",
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Odyssey-ML",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Thorlabs",
+        "id": "49777806-d11d-4a4b-8912-8f746f402c4e",
+        "title": "Graduate Software Engineering Scholarship Programme Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796722781,
+        "date_posted": 1796722679,
+        "url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply",
+        "locations": [
+            "Ely, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Thorlabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Nestle",
+        "id": "35f2c989-1d86-4986-be67-77d0282e5c50",
+        "title": "Ecommerce Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796722242,
+        "date_posted": 1796426338,
+        "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Nestle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wayve",
+        "id": "ff657a88-b620-4eb7-ab4d-c7ec92fada51",
+        "title": "Research Scientist Intern - GAIA World Models",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796728501,
+        "date_posted": 1794268800,
+        "url": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application?embed=true",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Wayve",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mistral AI",
+        "id": "f215e573-64e4-4168-879b-374ea11a4d8f",
+        "title": "AI Scientist Intern - Agentic Engineering - AI4Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796728170,
+        "date_posted": 1795478400,
+        "url": "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application?embed=true",
+        "locations": [
+            "London, UK",
+            "\u00cele-de-France, France",
+            "Amsterdam, Netherlands",
+            "Linz, Austria",
+            "Munich, Germany"
+        ],
+        "company_url": "https://simplify.jobs/c/Mistral-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mistral AI",
+        "id": "ed096387-03a6-4365-a778-30a2feae66f8",
+        "title": "AI Scientist Intern - Physics Models",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796727987,
+        "date_posted": 1795478400,
+        "url": "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application?embed=true",
+        "locations": [
+            "London, UK",
+            "\u00cele-de-France, France",
+            "Amsterdam, Netherlands",
+            "Linz, Austria",
+            "Munich, Germany"
+        ],
+        "company_url": "https://simplify.jobs/c/Mistral-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
