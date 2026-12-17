@@ -118,6 +118,13 @@
 </thead>
 <tbody>
 <tr>
+<td>🔥 <strong><a href="https://simplify.jobs/c/Instacart?utm_source=GHList&utm_medium=company">Instacart</a></strong></td>
+<td>Data Science PhD Intern 🎓</td>
+<td>NYC</td>
+<td><div align="center"><a href="https://instacart.careers/job/?gh_jid=8488275&utm_source=Simplify&ref=Simplify"><img src="https://i.imgur.com/fbjwDvo.png" width="50" alt="Apply"></a> <a href="https://simplify.jobs/p/517c0cd9-55c8-4547-a9ea-9b2b7bf83dd0?utm_source=GHList"><img src="https://i.imgur.com/aVnQdox.png" width="26" alt="Simplify"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
 <td><strong><a href="https://simplify.jobs/c/VanEck?utm_source=GHList&utm_medium=company">VanEck</a></strong></td>
 <td>Business Intelligence Intern</td>
 <td>NYC</td>
