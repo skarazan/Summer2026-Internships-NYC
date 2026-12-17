@@ -2,140 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Lumentum",
-        "id": "03c99f54-2456-40e5-9542-860a3d2f1c60",
-        "title": "Process Software Automation Co-op/Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776780721,
-        "date_posted": 1776780681,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Process-Software-Automation-Co-op-Intern_2026516",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "LHV Bank",
-        "id": "37f29c1c-945f-4e13-8bd8-5361bc6de5c8",
-        "title": "Data & AI Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776781081,
-        "date_posted": 1776780930,
-        "url": "https://job-boards.eu.greenhouse.io/lhvuk/jobs/4846737101",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/LHV-Bank",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Viavi Solutions",
-        "id": "9cae0d6c-f499-44c5-a5a9-5234789fde77",
-        "title": "Software Development Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776780541,
-        "date_posted": 1776780410,
-        "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Development-Intern_260004594-1",
-        "locations": [
-            "Germantown, MD"
-        ],
-        "company_url": "https://simplify.jobs/c/Viavi-Solutions",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Royal Bank of Canada",
-        "id": "82d96a08-e59e-4f51-9e70-54d3f74e23c2",
-        "title": "Global Risk Analytics Intern - Grm - 4 Months",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1776781121,
-        "date_posted": 1776780505,
-        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Global-Risk-Analytics-Intern--4-Months-_R-0000168758-2",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "ABB",
-        "id": "e1e01a47-7e14-4e65-b489-57688b4d6cf4",
-        "title": "Software Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776781435,
-        "date_posted": 1776781259,
-        "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Summer-2026_JR00031678-1",
-        "locations": [
-            "Pointe-Claire, QC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/ABB",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Royal Bank of Canada",
-        "id": "913b635e-054e-4fb0-ae27-8a27e80eee96",
-        "title": "Global Risk Analytics Intern",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1776781148,
-        "date_posted": 1776780760,
-        "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Global-Risk-Analytics-Intern--4-Months-_R-0000168758-1",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": " MAG Aerospace",
         "id": "ade6b810-b8e1-4dfa-9c06-063ac2e80631",
         "title": "Software Engineer Intern",
@@ -105419,7 +105285,7 @@
         "company_name": "Epic Games",
         "id": "9d04080d-0ad1-42fe-b047-599eef0c1fd7",
         "title": "Machine Learning Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026",
             "Summer 2027"
@@ -240765,7 +240631,7 @@
         "company_name": "Tesla",
         "id": "2e0213a1-7000-4405-b12c-fcc9b0f4ccec",
         "title": "Silicon Validation Engineer Intern - AI Hardware",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -243545,7 +243411,7 @@
         "company_name": "Tesla",
         "id": "fbc605f2-1c14-4f86-b047-d9e7c04be13a",
         "title": "AI Hardware Signal & Power Integrity Engineer Intern - AI Hardware",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -246040,7 +245906,7 @@
         "company_name": "Marvell",
         "id": "b7f5b1b5-57c0-4ea9-9a41-caf94e3e5ad8",
         "title": "Test Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -360319,7 +360185,7 @@
         "company_name": "DraftKings",
         "id": "5e3ec9de-8cd9-4e62-bd37-bb937a73dc1d",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -376848,7 +376714,7 @@
         "company_name": "Workstream",
         "id": "be2051f8-a2d6-43b6-b1fb-1c07cd506c24",
         "title": "Wearable Devices Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -380053,7 +379919,7 @@
         "company_name": "SambaNova Systems",
         "id": "70dc9d9a-6f1d-45da-b109-ba366d16c2f7",
         "title": "Design Verification Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -380157,7 +380023,7 @@
         "company_name": "SambaNova Systems",
         "id": "497858e5-5e3c-4444-83e7-09be20bc7f06",
         "title": "RTL Design Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -381797,7 +381663,7 @@
         "company_name": "United Parcel Service",
         "id": "821b7e21-2852-4472-ac93-68a82a5d0bd9",
         "title": "Industrial Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -382533,7 +382399,7 @@
         "company_name": "State Street",
         "id": "d0993388-3885-4832-906b-e548b1224d09",
         "title": "Software Engineer Intern - Integration Services",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -382750,7 +382616,7 @@
         "company_name": "State Street",
         "id": "4697bb13-acc9-434d-91d4-4787cc82510c",
         "title": "Full Stack Development Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -384868,7 +384734,7 @@
         "company_name": "Baker Hughes",
         "id": "7c30e152-1b89-423e-b498-8589336ee8e5",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407150,7 +407016,7 @@
         "company_name": "Baxter International",
         "id": "34c3e163-4f55-4740-b4d7-42f6d824a310",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407934,7 +407800,7 @@
         "company_name": "GEICO",
         "id": "d14b5b14-0f14-471d-a7f2-84f89afe4ccd",
         "title": "TDP Software and AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -422058,7 +421924,7 @@
         "company_name": "Unisys",
         "id": "278cf18c-26df-4b16-a087-4dbe70583975",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -428245,5 +428111,189 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "GreenLancer",
+        "id": "be6d6df3-6aff-4361-abb0-d7524155295d",
+        "title": "Software Engineer Intern - Summer 2027 Internship",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797503078,
+        "date_posted": 1797502910,
+        "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+        "locations": [
+            "Detroit, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/GreenLancer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Q-Block Computing",
+        "id": "b7f3dbd5-0708-4492-a111-ae3130edcc45",
+        "title": "Embedded Systems Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797505029,
+        "date_posted": 1797504967,
+        "url": "https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply",
+        "locations": [
+            "Ottawa, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Q-Block-Computing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Paccar",
+        "id": "f918b7cf-2884-453c-9695-5130844682b6",
+        "title": "Product & Market Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797505050,
+        "date_posted": 1796772479,
+        "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
+        "locations": [
+            "Renton, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Paccar",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Steelhead Technologies",
+        "id": "7c4c8877-f7aa-4ed6-8084-c2056cb6ff48",
+        "title": "Software Engineer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797506741,
+        "date_posted": 1797506589,
+        "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0",
+        "locations": [
+            "Calumet, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Steelhead-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Vertiv",
+        "id": "982b1685-1a9e-499f-9fcf-11149f9625c6",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797520891,
+        "date_posted": 1797520787,
+        "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
+        "locations": [
+            "Westerville, OH",
+            "Fort Lauderdale, FL",
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Vertiv",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "G-Research",
+        "id": "c95b3149-7f49-44fc-995a-5563b09ade60",
+        "title": "Architecture and Innovation Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1797520713,
+        "date_posted": 1797465600,
+        "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/G-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyworks",
+        "id": "c48f7dbf-55ec-40b8-a641-9b0303e457bc",
+        "title": "Analog Mixed-Signal Integrated Circuit Design Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797520362,
+        "date_posted": 1797520316,
+        "url": "https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors",
+        "locations": [
+            "Hillsboro, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Clarius Mobile Health",
+        "id": "48ac0750-66a2-4793-a39d-7214f1cf9fa6",
+        "title": "Software Development Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797520097,
+        "date_posted": 1797519878,
+        "url": "https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Clarius-Mobile-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
