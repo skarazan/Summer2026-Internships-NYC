@@ -1,168 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "DNV",
-        "id": "734c7f64-d004-4d4b-98f7-58bd6e9471b4",
-        "title": "Electric Grid Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776820288,
-        "date_posted": 1776820014,
-        "url": "https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6519",
-        "locations": [
-            "Corvallis, OR",
-            "Portland, OR"
-        ],
-        "company_url": "https://simplify.jobs/c/DNV",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "BillionToOne",
-        "id": "6ed532f3-1df8-45cc-8cb3-ed0f50970ad3",
-        "title": "Product Management Intern - Software Engineering",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776820861,
-        "date_posted": 1776820695,
-        "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4687612005",
-        "locations": [
-            "Menlo Park, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/BillionToOne",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "SoFi",
-        "id": "ce1752df-4c4b-4ff6-8f2e-f8729f90be10",
-        "title": "Data Scientist Intern - Risk Data Analytics",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776820775,
-        "date_posted": 1776820665,
-        "url": "https://www.sofi.com/careers/sofi-university/7553330003?gh_jid=7553330003",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/SoFi",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Hewlett Packard (HP)",
-        "id": "10bcd743-af59-4ec4-88bb-d785778d5cd9",
-        "title": "Product Management Intern - Advanced Concepts & Future Technologies",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776820141,
-        "date_posted": 1776820074,
-        "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Fountain-Valley-California-United-States-of-America/Product-Management-Intern---Advanced-Concepts---Future-Technologies_UNI3567-1",
-        "locations": [
-            "Fountain Valley, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Hewlett-Packard",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Hewlett Packard (HP)",
-        "id": "5770a808-bc95-42fd-9d08-8f59aa1292e6",
-        "title": "Product Management Intern - Advanced Concepts & Future Technologies",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776820141,
-        "date_posted": 1776820088,
-        "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Fountain-Valley-California-United-States-of-America/Product-Management-Intern---Advanced-Concepts---Future-Technologies_UNI3567",
-        "locations": [
-            "Fountain Valley, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Hewlett-Packard",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Bright Machines",
-        "id": "536cd811-0457-4121-8fb2-3f3ea2897786",
-        "title": "AI Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776819961,
-        "date_posted": 1776819926,
-        "url": "https://jobs.lever.co/brightmachines/03006bd3-f47e-47bc-9502-88c66558af06/apply",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Bright-Machines",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Zoox",
-        "id": "02c4b28c-0b01-46c5-bf32-a687b3b5240a",
-        "title": "PhD Research Intern - Object Detection and Tracking",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776820141,
-        "date_posted": 1776819969,
-        "url": "https://jobs.lever.co/zoox/b6da7d77-18ae-4ba7-a4d2-af1891c87d42/apply",
-        "locations": [
-            "San Mateo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Zoox",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "RoboForce",
         "id": "cb8969ea-a048-45c2-8ba6-f00ae4e5743a",
@@ -92808,7 +92646,7 @@
         "company_name": "InstaLILY",
         "id": "a2aeebc4-51ed-4d12-a99b-4015f9481842",
         "title": "Software Engineer 1 Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -159294,7 +159132,7 @@
         "company_name": "Tesla",
         "id": "43841eec-e864-4974-9040-b082631ecd4c",
         "title": "Software Engineer Intern - AI Tooling",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -168464,7 +168302,7 @@
         "company_name": "Tesla",
         "id": "d6bbc3f2-149a-4cb2-9752-3bcd80011975",
         "title": "Embedded Systems Software Engineer Intern - AI Platforms",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -175628,7 +175466,7 @@
         "company_name": "Scale AI",
         "id": "58cf8fe8-1a98-42de-92d9-2a915d02739d",
         "title": "Software Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -176124,7 +175962,7 @@
         "company_name": "Tesla",
         "id": "9782344e-0072-4996-ae4d-b36ef27d13db",
         "title": "Software Engineer Intern - Code Hardening & Framework Resilience - Robotaxi",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -187904,7 +187742,7 @@
         "company_name": "Tesla",
         "id": "dac9504d-3656-4127-972c-fc70bc04666a",
         "title": "Software Engineer Intern - Autonomy Systems Foundations",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -190122,7 +189960,7 @@
         "company_name": "Garmin",
         "id": "e8d536f6-1407-4e2e-9a66-49ce1606fdf5",
         "title": "Cartography Technician Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -195189,7 +195027,7 @@
         "company_name": "Garmin",
         "id": "5322aece-0e58-4f57-8a8a-26a75fa8f783",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -195919,7 +195757,7 @@
         "company_name": "Tesla",
         "id": "43f7ea35-f35d-4add-a344-e6dc42c8dbaa",
         "title": "Robotics Physics Modeling Engineer Intern - Model Based Design - Optimus",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -202441,7 +202279,7 @@
         "company_name": "Intel",
         "id": "00477c84-78f9-450f-a8d3-9a9d51505a67",
         "title": "System Technology Research Engineer Intern - Foundry System Technology",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -227741,7 +227579,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -244670,7 +244508,7 @@
         "company_name": "Marvell",
         "id": "b7f5b1b5-57c0-4ea9-9a41-caf94e3e5ad8",
         "title": "Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -249793,7 +249631,7 @@
         "company_name": "Micron Technology",
         "id": "f7007672-60be-4e79-8cc0-b6eee4d0c1f5",
         "title": "Compute System Compatibility Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -282596,7 +282434,7 @@
         "company_name": "General Motors",
         "id": "8efc5434-3c49-410a-90f6-5f6124037e2b",
         "title": "Product Management Intern - Vehicle Autonomy",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -285550,7 +285388,7 @@
         "company_name": "Tesla",
         "id": "c2b83547-72d8-4dc5-8cc9-ea1825ebf4e6",
         "title": "Software Engineer Intern - SI Data Infrastructure",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -287182,7 +287020,7 @@
         "company_name": "Qualcomm",
         "id": "6128a4f5-8798-47fb-a46b-e553d79e7c09",
         "title": "Automotive Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -288786,7 +288624,7 @@
         "company_name": "Johnson & Johnson",
         "id": "c9f2736c-ca54-46f8-98a1-81570a3bd159",
         "title": "Quality Data Science Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -292498,7 +292336,7 @@
         "company_name": "Leonardo",
         "id": "28838c9c-1d54-4f35-ba17-e5543e9cbdeb",
         "title": "Analytics Engineer Industrial Placement Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -293109,7 +292947,7 @@
         "company_name": "Intel",
         "id": "3a9db7a0-7d9e-4ab8-bf19-e02a354de08f",
         "title": "AI Data Science / Software Engineering PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -315602,7 +315440,7 @@
         "company_name": "Bridge Neurotech",
         "id": "b4f29a88-6c81-4e77-b066-260acc9ce202",
         "title": "Machine Learning Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -325707,7 +325545,7 @@
         "company_name": "Itron",
         "id": "13f44310-92f3-43a5-bc53-fd9a9ef15ca8",
         "title": "Systems Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Spring 2027"
         ],
@@ -326021,7 +325859,7 @@
         "company_name": "Cartesian Systems",
         "id": "a10f6985-4ead-4559-a478-0bdbae54544d",
         "title": "Research Assistant Micro-Intern - IAP - Alumni Host",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -344288,7 +344126,7 @@
         "company_name": "Tesla",
         "id": "8c8362c9-f137-4db2-bae1-421d4b24b60c",
         "title": "Software Engineer Intern - SI Reinforcement Learning",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -346448,7 +346286,7 @@
         "company_name": "Schweitzer Engineering Laboratories",
         "id": "e46db8b4-5fd0-4667-a875-cfb503bd75ac",
         "title": "Hardware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -353268,7 +353106,7 @@
         "company_name": "Rockwell Automation",
         "id": "fce71d08-ec97-468e-aa90-37ca3597e43f",
         "title": "Software Developer/Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -356679,7 +356517,7 @@
         "company_name": "Moderna",
         "id": "48ddcede-c790-46a9-878d-5e906722c469",
         "title": "Investigator Site Budgets & Contracts Co-op - Data Integration & Reporting",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -370811,7 +370649,7 @@
         "company_name": "Dometic",
         "id": "135075f8-db28-419e-a161-87297aa5c3d2",
         "title": "Product Designer Co-op - Software",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -372092,7 +371930,7 @@
         "company_name": "Tesla",
         "id": "9c50d6d5-ef29-435d-8941-7d083495ada7",
         "title": "Software Engineer Intern - SI Hardware Architecture Simulation",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -380180,7 +380018,7 @@
         "company_name": "City Utilities of Springfield",
         "id": "4382c46c-8445-40f8-8a5f-d05738ce3bc0",
         "title": "Power Station CMMS Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -400273,7 +400111,7 @@
         "company_name": "Skyworks",
         "id": "e32db610-407f-4227-8414-30ed8774fabd",
         "title": "RFIC Design Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -418307,7 +418145,7 @@
         "company_name": "CVS Health",
         "id": "a0bdfddc-2a81-40ef-8447-c934606b4bce",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -427203,7 +427041,7 @@
         "company_name": "Camping World",
         "id": "ec87ea80-604b-40e8-9c70-94613319d720",
         "title": "Junior AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -427810,7 +427648,7 @@
         "company_name": "Centene",
         "id": "df00e9ea-e17d-4516-9f06-35d603c7cb19",
         "title": "Data Analytics Intern - Specialty Pharmacy, Undergraduate",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428797,6 +428635,263 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Roblox",
+        "id": "909d9e12-b66a-4567-b92e-363a972fd500",
+        "title": "Analytics Data Product Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797560807,
+        "date_posted": 1797553386,
+        "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Roblox",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Prosper Global",
+        "id": "87787d35-0687-4c78-9abb-3dc51c952331",
+        "title": "Geospatial Analytics & Mapping Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797559751,
+        "date_posted": 1797559575,
+        "url": "https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Prosper-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Corsair",
+        "id": "e42934fc-6381-4fe3-b31f-e223022616d5",
+        "title": "Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561904,
+        "date_posted": 1797561767,
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Corsair",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Barracuda Networks",
+        "id": "6ade82f1-dc04-4dff-bdcf-3b7e470348c9",
+        "title": "Marketing Data Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561904,
+        "date_posted": 1797561752,
+        "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false",
+        "locations": [
+            "Campbell, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/BarracudaNetworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tesla",
+        "id": "f0fecf84-d1b5-486a-98d3-f14ec0c10b3d",
+        "title": "Mobile Applications Intern - Automated Diagnostics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561750,
+        "date_posted": 1797561659,
+        "url": "https://www.tesla.com/careers/search/job/292512",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tesla",
+        "id": "bd56bba8-0e52-4875-842d-95672f25f4b6",
+        "title": "Software Engineer Intern - Module Infrastructure, Terafab",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561575,
+        "date_posted": 1797561497,
+        "url": "https://www.tesla.com/careers/search/job/293401",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The State Bar of California",
+        "id": "8da2e2ad-a304-40bd-a173-2f3a020dd8da",
+        "title": "Tech Internship - Office of Chief Trial Counsel",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561550,
+        "date_posted": 1797561417,
+        "url": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155",
+        "locations": [
+            "LA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-State-Bar-Of-California",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tesla",
+        "id": "6ed3c38b-bd29-4731-a694-c33a7d299610",
+        "title": "Software Engineer Intern - Cell Data Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561566,
+        "date_posted": 1797561536,
+        "url": "https://www.tesla.com/careers/search/job/293227",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Netflix",
+        "id": "8ed8ac9b-b854-457c-aff3-e780b1a73184",
+        "title": "Video Algorithms & Media Systems Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1797561439,
+        "date_posted": 1797561252,
+        "url": "https://explore.jobs.netflix.net/careers/job/790320138886",
+        "locations": [
+            "LA",
+            "Los Gatos, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Netflix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lux Aeterna",
+        "id": "ccdddf21-e63b-47b2-9b27-10fffabb6a4d",
+        "title": "Software Engineer Intern - Ground & Operations",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797563384,
+        "date_posted": 1797563248,
+        "url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Lux-Aeterna",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lux Aeterna",
+        "id": "a9bd420b-1884-4532-ac88-4a28d57df889",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797563369,
+        "date_posted": 1797563248,
+        "url": "https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Lux-Aeterna",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
