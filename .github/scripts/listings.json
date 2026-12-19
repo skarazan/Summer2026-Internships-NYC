@@ -141995,7 +141995,7 @@
         "company_name": "Trane Technologies",
         "id": "98540e92-9f57-4fcc-9005-6dc6593e8205",
         "title": "AI Intern - AI Product Management - AI Controls Integration",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -177647,7 +177647,7 @@
         "company_name": "Dick's Sporting Goods",
         "id": "81ff5e49-75e0-4fad-9011-3c8dc942fe8a",
         "title": "Retail Analytics Intern - Corporate Internship",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -202815,7 +202815,7 @@
         "company_name": "North Atlantic Industries",
         "id": "681ee3a4-4960-4e5f-a52d-e808a1eb414a",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -225704,7 +225704,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -280982,7 +280982,7 @@
         "company_name": "Microsoft",
         "id": "2f809092-b7fc-460f-a4e3-0bb90bdac60b",
         "title": "Researcher Intern - Coreai",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367419,7 +367419,7 @@
         "company_name": "North Atlantic Industries",
         "id": "33919652-9bd9-484e-a9f6-0e54a5e8dcc6",
         "title": "Electrical Engineer Power Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409962,7 +409962,7 @@
         "company_name": "Hologic",
         "id": "5790dda3-bf43-4374-8285-0e489f257cc6",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -415272,7 +415272,7 @@
         "company_name": "Propio Language Services",
         "id": "23c7dbdd-a16e-40ea-8165-066ff81c658f",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424656,7 +424656,7 @@
         "company_name": "HP Inc.",
         "id": "71f13602-7b3c-49d2-aa06-c7192620fbda",
         "title": "Software and Engineering Intern - Imaging and Print",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424727,7 +424727,7 @@
         "company_name": "HP Inc.",
         "id": "08af6cf6-3326-4417-aebc-798c1bbd541b",
         "title": "Software and Engineering Intern - Imaging and Print",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -430393,5 +430393,126 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Nokia",
+        "id": "4b1ac9bf-c179-484a-9d8e-e3a0944754dd",
+        "title": "Opto-Electronic Integration Research Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797673012,
+        "date_posted": 1797435166,
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824",
+        "locations": [
+            "New Providence, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Nokia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GE Vernova",
+        "id": "27f7972c-6c75-4105-bd5b-ad5e7966c324",
+        "title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797674043,
+        "date_posted": 1796774400,
+        "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2",
+        "locations": [
+            "Washington, DC",
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/GE-Vernova",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tesla",
+        "id": "a01b6daa-fc16-4e66-891f-ca5ed57862c4",
+        "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797675353,
+        "date_posted": 1797675202,
+        "url": "https://www.tesla.com/careers/search/job/293527",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Zoox",
+        "id": "c50f8113-f8bd-4266-889a-e07717669d69",
+        "title": "Process Improvement Intern - Customer Support",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797676049,
+        "date_posted": 1795129922,
+        "url": "https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply",
+        "locations": [
+            "Foster City, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Zoox",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GE Vernova",
+        "id": "7fceecb7-8049-4f56-b545-8ac2de8c8235",
+        "title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797681601,
+        "date_posted": 1796774400,
+        "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-1",
+        "locations": [
+            "Washington, DC",
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/GE-Vernova",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
