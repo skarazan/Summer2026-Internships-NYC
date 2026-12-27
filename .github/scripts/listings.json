@@ -2,74 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Tempus",
-        "id": "2434350c-49cd-4956-9d1d-fab686918a3f",
-        "title": "AI Data Science Analyst Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777597959,
-        "date_posted": 1777597654,
-        "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/AI-Data-Science-Summer-Analyst_JR202600377",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Tempus",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "AirCapture",
-        "id": "1c2e13f9-4c83-40c2-b657-70610ed15816",
-        "title": "Climate Policy & Carbon Markets Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777598461,
-        "date_posted": 1777598438,
-        "url": "https://job-boards.greenhouse.io/aircapture/jobs/4678154006",
-        "locations": [
-            "Berkeley, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/AirCapture",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Tempus",
-        "id": "7c4c6576-4a3b-4635-9cb3-3337564d61c3",
-        "title": "AI Data Science Associate Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777597945,
-        "date_posted": 1777597655,
-        "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/AI-Data-Science-Summer-Associate_JR202600379",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Tempus",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "RTX",
         "id": "cd385d8f-6fdb-4050-a460-6ee6b6f2ecb8",
         "title": "Data Science Intern - Data Science",
@@ -442471,6 +442403,294 @@
             "Strafford, MO"
         ],
         "company_url": "https://simplify.jobs/c/Brewer-Science",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cuyahoga Community College",
+        "id": "3afb9160-cbc1-43f7-9a4c-8c7fa7c8c6ee",
+        "title": "Computer Science Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798329273,
+        "date_posted": 1798329140,
+        "url": "https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c",
+        "locations": [
+            "Parma, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Cuyahoga-Community-College",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ACS Technologies",
+        "id": "571e087e-716f-4487-bf9f-c09142157347",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798328709,
+        "date_posted": 1798328532,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3",
+        "locations": [
+            "Florence, SC",
+            "South Carolina",
+            "Greenville, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/ACS-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Data Device Corporation",
+        "id": "cde765d9-c93d-44d6-90ce-b197ae2c4ab8",
+        "title": "Software Engineer Intern - Software",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798330898,
+        "date_posted": 1798330731,
+        "url": "https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Data-Device-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Data Device Corporation",
+        "id": "93de17f4-7793-4a49-9295-aa98da2725be",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798330894,
+        "date_posted": 1798330731,
+        "url": "https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Data-Device-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Village of Hoffman Estates",
+        "id": "f86a9f2c-dc54-41eb-9308-474ef2c8d441",
+        "title": "Spatial Technology Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798330690,
+        "date_posted": 1797919200,
+        "url": "https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0",
+        "locations": [
+            "Hoffman Estates, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Village-Of-Hoffman-Estates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Southern California Regional Rail Authority",
+        "id": "8878f6cd-e9d0-47f5-8f4f-f56a28afbfa0",
+        "title": "Facilities & Fleet Maintenance Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798330702,
+        "date_posted": 1797580800,
+        "url": "https://www.governmentjobs.com/careers/scrra/jobs/5581819-0",
+        "locations": [
+            "LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Southern-California-Regional-Rail-Authority",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kentucky Personnel Cabinet",
+        "id": "01fe81d8-bbe1-47d8-b431-8707f1690156",
+        "title": "Team Kentucky Internship - Transportation, Department of Highways",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798329666,
+        "date_posted": 1798329600,
+        "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet",
+        "locations": [
+            "Frankfort, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kentucky Personnel Cabinet",
+        "id": "fa0e1d40-ec2e-44f8-9a17-f05110b5bba5",
+        "title": "Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798329601,
+        "date_posted": 1798329599,
+        "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet",
+        "locations": [
+            "Frankfort, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kentucky Personnel Cabinet",
+        "id": "39064e86-585b-4609-b95c-07514c8b00c6",
+        "title": "Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798329651,
+        "date_posted": 1798329600,
+        "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet",
+        "locations": [
+            "Frankfort, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Kentucky Personnel Cabinet",
+        "id": "0537f8fc-3fb3-4b37-ae38-c582c550dd50",
+        "title": "Team Kentucky Internship Program - Public Protection, Office of Information Technology",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798329601,
+        "date_posted": 1798329599,
+        "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet",
+        "locations": [
+            "Frankfort, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Spotlight",
+        "id": "6ae6fedd-2bf1-4a8e-8194-1a1583ecc04f",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798339861,
+        "date_posted": 1796226642,
+        "url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor",
+        "locations": [
+            "Kansas City, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/SpotlightIO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trackman",
+        "id": "a53e79f0-6c0f-49e2-be18-b2ef76a9ab9a",
+        "title": "Baseball Data Operations Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798339148,
+        "date_posted": 1796219811,
+        "url": "https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1",
+        "locations": [
+            "Stamford, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Trackman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CLEAR",
+        "id": "898fe374-8d7c-439a-a8ae-7f501439fcdd",
+        "title": "Conversational AI & Member Experience Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798340581,
+        "date_posted": 1798337873,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
