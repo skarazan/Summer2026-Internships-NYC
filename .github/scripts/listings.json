@@ -2,50 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Trane Technologies",
-        "id": "81bdf7c2-436c-4cda-99e3-12b63b16ab1b",
-        "title": "Brainbox AI Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777702367,
-        "date_posted": 1777702022,
-        "url": "https://careers.tranetechnologies.com/global/en/job/JR-3820",
-        "locations": [
-            "Montreal, QC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Trane-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Yai",
-        "id": "dd135531-edab-4cc4-8f7e-ec2d1c3133d2",
-        "title": "Tech Fellow",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1777715376,
-        "date_posted": 1777714282,
-        "url": "https://yai.wd5.myworkdayjobs.com/careers/job/Manhattan/Tech-Fellowship_R024506",
-        "locations": [
-            "Union City, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Yai",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Fiserv",
         "id": "74545956-3994-49de-a78c-00523b0deccd",
         "title": "Technology Intern",
@@ -60,28 +16,6 @@
             "Alpharetta, GA"
         ],
         "company_url": "https://simplify.jobs/c/Fiserv",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "KION Group",
-        "id": "b42a45f1-7811-4fcf-8999-e99d8e2b8a6d",
-        "title": "RLS Intern - Technical Information & Documentation",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777716181,
-        "date_posted": 1777715304,
-        "url": "https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Holland-MI-United-States/RLS-Intern---Technical-Information---Documentation_JR-0088330-1",
-        "locations": [
-            "Grand Rapids, MI",
-            "Holland, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/KION-Group",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
@@ -214379,7 +214313,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -249695,7 +249629,7 @@
         "company_name": "ABB",
         "id": "f8e5913f-abf8-4eed-838d-d784c5b7907b",
         "title": "AI Engineering ERP Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -250087,7 +250021,7 @@
         "company_name": "ABB",
         "id": "fc5e6607-4ac0-4e9c-9d0d-429cb1076eee",
         "title": "AI Engineering Intern - Business Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -341200,7 +341134,7 @@
         "company_name": "Meta",
         "id": "cfdccbd3-a69e-4b33-a025-344e263dac2d",
         "title": "Research Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -366263,7 +366197,7 @@
         "company_name": "Microsoft",
         "id": "e473c3fe-63c0-4a4e-be41-a27e89b8f122",
         "title": "Research Intern - Distributed AI systems for agentic workflows",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -374875,7 +374809,7 @@
         "company_name": "Trimble",
         "id": "b3ecba47-0df2-4ed4-9de3-1ced40538176",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -374967,7 +374901,7 @@
         "company_name": "Trimble",
         "id": "b244da04-58ed-497d-96ed-ffff5f6e430b",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -412351,7 +412285,7 @@
         "company_name": "Bank of Montreal",
         "id": "c4265dc5-cc5b-456e-9afd-cf338941c13b",
         "title": "Data Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412608,7 +412542,7 @@
         "company_name": "Bank of Montreal",
         "id": "921e1cb2-1427-4a31-b163-872df75c61c8",
         "title": "Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412887,7 +412821,7 @@
         "company_name": "Bank of Montreal",
         "id": "2cbcf249-591e-461b-b7e9-8f587dca153f",
         "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412933,7 +412867,7 @@
         "company_name": "Bank of Montreal",
         "id": "10d97092-5e54-461c-a8fd-5bb2b7cf3b4d",
         "title": "Data Scientist Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412979,7 +412913,7 @@
         "company_name": "Bank of Montreal",
         "id": "0ce79688-8ef5-4ade-977c-c1f9f962eb71",
         "title": "Junior Mainframe Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413000,7 +412934,7 @@
         "company_name": "Bank of Montreal",
         "id": "0833e02a-b108-45fd-979b-26a8b08ffebb",
         "title": "Junior Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413021,7 +412955,7 @@
         "company_name": "Bank of Montreal",
         "id": "030aed57-0dbd-4ea7-b5b6-8a988f47f20c",
         "title": "Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418536,7 +418470,7 @@
         "company_name": "DensityAI",
         "id": "b23efabf-f150-4c69-9683-c456712a00c0",
         "title": "Technical Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
