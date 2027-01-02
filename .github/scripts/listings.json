@@ -208742,7 +208742,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -405930,7 +405930,7 @@
         "company_name": "University of Phoenix",
         "id": "bd869e43-56d8-4d28-8d64-f036b03e469b",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424269,7 +424269,7 @@
         "company_name": "WoodmenLife",
         "id": "6dd0e1c7-c889-489d-9967-65a935a4148e",
         "title": "Product Owner Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -444310,6 +444310,29 @@
             "Schofield, WI"
         ],
         "company_url": "https://simplify.jobs/c/Greenheck-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "WingSwept",
+        "id": "c88207df-b92b-4bd8-b016-d13902b74c27",
+        "title": "Full Stack Web Developer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798848541,
+        "date_posted": 1798848442,
+        "url": "https://wingswept.bamboohr.com/careers/10/",
+        "locations": [
+            "Garner, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/WingSwept",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
